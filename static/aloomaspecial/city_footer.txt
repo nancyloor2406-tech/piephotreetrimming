@@ -1,0 +1,47 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 20px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">1. What is the average price for tree trimming in #State?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">The average price for tree trimming in #State typically ranges from $300 to $850. Factors such as tree height and accessibility within the #State area will impact the final tree trimming service cost in #State.</p>
+                <h4 class="template4 palooma" style="font-size:large;">2. Is it better to trim or prune a tree in #State?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">It depends on your goal. Tree trimming in #State is usually for aesthetic shaping, while a tree pruning service in #State is done for the health and safety of the tree.</p>
+                <h4 class="template4 palooma" style="font-size:large;">3. When should I hire a shrub trimming service near me in #State?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Most shrubs around #State should be trimmed after they finish blooming or during dormancy. Our shrub trimming near me in #State experts can provide a specific schedule for your plants.</p>
+                <h4 class="template4 palooma" style="font-size:large;">4. Should I hire a professional for tree limb trimming in #State?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Absolutely. Hiring tree care professionals in #State is safer for you and healthier for the tree, as we use sanitized tools and proper safety rigging.</p>
+                <h4 class="template4 palooma" style="font-size:large;">5. Can you help with a tree and root removal in #State?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We offer full tree and root removal in #State to ensure that invasive roots don't continue to damage your property after the tree is gone.</p>
+                <div class="callalooma mx-auto"><a href="tel:833-435-4424">Click Here To Call Us (833) 435-4424</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
